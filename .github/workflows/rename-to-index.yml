@@ -1,0 +1,20 @@
+name: Rename freebee-page to index
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename freebee-page.html to index.html
+        run: |
+          git config user.name "thecheftrent-coder"
+          git config user.email "thecheftrent@gmail.com"
+          git mv freebee-page.html index.html
+          git commit -m "Rename freebee-page.html to index.html"
+          git push
