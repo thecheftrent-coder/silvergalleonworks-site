@@ -300,6 +300,25 @@
       .compat-box ul { margin: 0; padding-left: 20px; }
       .compat-box p { margin: 0; }
 
+      /* Local Sellers & Services */
+      .region-head { font-family: "Barlow Condensed", sans-serif; font-size: 21px; text-transform: uppercase; letter-spacing: .03em; margin: 0 0 16px; }
+      .sellers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+      .seller-card { background: var(--bg-raise); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; }
+      .seller-card h3 { font-family: "Barlow Condensed", sans-serif; font-size: 25px; text-transform: uppercase; margin: 0 0 4px; }
+      .seller-card h3 .tag {
+        font-family: "Barlow", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: .05em;
+        vertical-align: middle; background: var(--chip-bg); color: var(--amber-ink);
+        border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; margin-left: 8px;
+        text-transform: uppercase;
+      }
+      .seller-where { color: var(--muted); font-weight: 600; margin: 0 0 14px; font-size: 16.5px; }
+      .seller-card ul { margin: 0; padding-left: 20px; }
+      .seller-card p, .seller-card li { color: var(--ink-soft); font-size: 16.5px; }
+      .seller-card li { margin-bottom: 5px; }
+      .seller-card strong { color: var(--ink); }
+      .sellers-note { margin-top: 22px; color: var(--ink-soft); font-size: 16.5px; max-width: 46em; }
+      .sellers-note p { margin: 0 0 10px; }
+
       /* Pricing */
       .pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch; }
       .price-card { background: var(--bg-raise); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; display: flex; flex-direction: column; }
@@ -381,7 +400,7 @@
         .features { grid-template-columns: 1fr; }
         .screens-grid { grid-template-columns: 1fr; max-width: 400px; }
         .overtime-grid { grid-template-columns: 1fr; }
-        .compat-grid, .pricing-grid, .privacy-grid, .road { grid-template-columns: 1fr; }
+        .compat-grid, .pricing-grid, .privacy-grid, .road, .sellers-grid { grid-template-columns: 1fr; }
         .support-band { grid-template-columns: 1fr; padding: 30px 24px; }
         section { padding: 54px 0; }
         section[id], header[id] { scroll-margin-top: 148px; }
@@ -407,6 +426,7 @@
           <a href="#screens">Screens</a>
           <a href="#overtime">Over time</a>
           <a href="#pricing">Pricing</a>
+          <a href="#local-sellers">Local Sellers</a>
           <a href="#faq">FAQ</a>
           <a href="#support">Support</a>
           <a href="#privacy">Privacy</a>
@@ -735,6 +755,35 @@
               <h3>Mirror — a rear camera view <span class="tag">Idea</span></h3>
               <p>A small wireless camera under the back seat, feeding a live rear view on the dash — a mirror that never vibrates blurry, on a phone or a mid-size tablet. Riders already ask for this; we're exploring it, possibly with a camera partner, once FreeBee has riders.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="rule" />
+
+      <!-- Local Sellers & Services -->
+      <section id="local-sellers">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Local sellers &amp; services</h2>
+            <p>Grey-market bikes have two problems after the sale: finding a local seller with a bike in town today, and finding a local human who actually works on these bikes. This is the FreeBee directory — local sellers and mechanics, listed by region, with vouches from real buyers and customers in our FreeBee Owners group.</p>
+          </div>
+          <h3 class="region-head">Mountain West</h3>
+          <div class="sellers-grid">
+            <div class="seller-card">
+              <h3>Voltz n Boltz <span class="tag">Service</span></h3>
+              <p class="seller-where">Highland, Utah — Matthew Ford</p>
+              <ul>
+                <li><strong>Services:</strong> repairs, mods and general service on electric dirt bikes</li>
+                <li><strong>Works on:</strong> Surron and other e-motos</li>
+                <li><strong>Contact:</strong> phone <a href="tel:+18012349876">801-234-9876</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="sellers-note">
+            <p>Community-listed, not a guarantee by Silver Galleon Works. Vouches are members' own reports — do your own homework like any private sale.</p>
+            <p>Grey-market bikes carry no factory warranty — which is exactly why who you buy from, and who works on it, matters.</p>
+            <p>Sell bikes locally, or work on them? The full directory — with buyer and customer vouches on every listing — lives in the <a href="https://www.facebook.com/groups/1121587357123002">FreeBee Owners group</a>. Join and ask about a listing.</p>
           </div>
         </div>
       </section>
