@@ -2,6 +2,21 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script>
+      /* freebee-qr-go-routing: printed FreeBee QR codes point at /?go=1 so the target can be re-pointed later. No go=1 = do nothing. */
+      (function () {
+        try {
+          if (new URLSearchParams(window.location.search).get('go') === '1') {
+            var ua = navigator.userAgent || '';
+            if (/iPhone|iPad|iPod/i.test(ua)) {
+              window.location.replace('https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227');
+            } else if (/Android/i.test(ua)) {
+              window.location.replace('https://silvergalleonworks.com/');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <meta name="google-site-verification" content="wJ7_IPAZ9Wu8SRfki6__g6cjNEiXQvXkn_AprggSLCQ" />
