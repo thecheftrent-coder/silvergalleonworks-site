@@ -11,7 +11,7 @@
             if (/iPhone|iPad|iPod/i.test(ua)) {
               window.location.replace('https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227');
             } else if (/Android/i.test(ua)) {
-              window.location.replace('https://silvergalleonworks.com/');
+              window.location.replace('https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee');
             }
           }
         } catch (e) {}
@@ -35,11 +35,11 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "FreeBee Ultra Bee Dashboard",
-      "operatingSystem": ["iOS"],
+      "operatingSystem": ["iOS", "Android"],
       "applicationCategory": "UtilitiesApplication",
       "description": "Read-only dashboard app for the Surron Ultra Bee electric dirt bike: battery, health, cell voltages, mileage and settings read over Bluetooth. No account, no binding, no subscription.",
       "url": "https://silvergalleonworks.com/",
-      "downloadUrl": "https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227",
+      "downloadUrl": ["https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227", "https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee"],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "author": { "@type": "Organization", "name": "Silver Galleon Works LLC", "url": "https://silvergalleonworks.com/" }
     }
@@ -446,6 +446,7 @@
           <a href="#support">Support</a>
           <a href="#privacy">Privacy</a>
           <a class="nav-notify" href="https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227">App Store</a>
+          <a class="nav-notify" href="https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee">Google Play</a>
         </div>
       </div>
     </nav>
@@ -453,12 +454,13 @@
     <header class="hero" id="top">
       <div class="hero-inner">
         <div>
-          <span class="status-chip">Live now on the App Store</span>
+          <span class="status-chip">Live now on the App Store and Google Play</span>
           <h1>Your Surron Ultra Bee.<br /><span class="gold">Fully in view.</span></h1>
           <p class="hero-sub">FreeBee™ is an independent dashboard app for the Surron Ultra Bee — 2024, 2025 and 2026. It connects to your bike and shows its battery, health and ride data in plain words — the readings your bike already reports, finally easy to see.</p>
           <p class="hero-note">FreeBee only reads your bike. It never writes to, changes, or reprograms your motorcycle — not its settings, not its modes, not anything. It has no way to send commands to the bike.</p>
           <div class="hero-ctas">
             <a class="btn btn-gold" href="https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227">Get FreeBee on the App Store</a>
+            <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee">Get FreeBee on Google Play</a>
             <a class="btn btn-ghost" href="https://www.facebook.com/groups/1121587357123002">Join FreeBee Owners</a>
             <a class="btn btn-ghost" href="#readings">See what it shows</a>
             <a class="btn btn-ghost" href="#pricing">Free vs. full unlock</a>
@@ -685,7 +687,7 @@
                 <li>2024 Ultra Bee</li>
                 <li>2025 Ultra Bee</li> <li>2026 Ultra Bee</li>
                 <li>Grey-market bikes included — no region check, no binding</li>
-                <li>iPhone — the Android version is built and in Google Play review now</li>
+                <li>iPhone and Android</li>
               </ul>
             </div>
             <div class="compat-box">
@@ -739,7 +741,8 @@
           <p class="pricing-note">The unlock follows <strong>you</strong>, not your bike — it works on any bike you own, and a used-bike buyer never finds the app locked to a previous owner. If FreeBee can't connect to a listed supported bike within 30 days of purchase, we'll walk you through Apple's refund process and won't contest it.</p>
           <div class="notify-row">
             <a class="btn btn-gold" href="https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227">Get FreeBee on the App Store</a>
-            <p>FreeBee is live on the App Store. Download it free, connect to your bike, and make sure it works before you buy the unlock.</p>
+            <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee">Get FreeBee on Google Play</a>
+            <p>FreeBee is live on the App Store and Google Play. Download it free, connect to your bike, and make sure it works before you buy the unlock.</p>
           </div>
         </div>
       </section>
@@ -763,8 +766,8 @@
               <p>The long road leads toward FreeBee as an independent companion for electric motorcycles generally — common battery systems and controllers, not just one brand. Every new platform gets the same rule: verified on real hardware before it's claimed.</p>
             </div>
             <div class="road-item">
-              <h3>Android <span class="tag">In review</span></h3>
-              <p>The Android version is built and in Google Play review now, published under Silver Galleon Works LLC. It goes live the day Google clears it, no date promised.</p>
+              <h3>Android <span class="tag">Live</span></h3>
+              <p>FreeBee for Android is live on Google Play, published under Silver Galleon Works LLC, the same FreeBee as on iPhone. <a href="https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee">Get it on Google Play</a>.</p>
             </div>
             <div class="road-item">
               <h3>Mirror — a rear camera view <span class="tag">Idea</span></h3>
