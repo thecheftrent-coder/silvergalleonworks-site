@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Get FreeBee — App Store or Google Play</title>
+    <meta name="description" content="Get FreeBee, the dashboard app for the Surron Ultra Bee. Pick your store: App Store for iPhone, Google Play for Android." />
+    <style>
+      :root {
+        --bg: #f6f4ee;
+        --bg-raise: #ffffff;
+        --ink: #1b1812;
+        --ink-soft: #4c463a;
+        --gold: #f6b41e;
+        --line: #ddd6c4;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #100e0a;
+          --bg-raise: #1a1712;
+          --ink: #f3efe4;
+          --ink-soft: #b8b09c;
+          --line: #332d20;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        display: flex;
+        min-height: 100dvh;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 18px;
+      }
+      main { width: 100%; max-width: 430px; text-align: center; }
+      .badge {
+        display: inline-block;
+        background: var(--gold);
+        color: #1b1812;
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 0.04em;
+        padding: 5px 12px;
+        border-radius: 999px;
+        text-transform: uppercase;
+      }
+      h1 { font-size: 34px; margin: 16px 0 6px; }
+      .sub { color: var(--ink-soft); font-size: 17px; margin: 0 0 8px; line-height: 1.45; }
+      #hint { min-height: 24px; font-weight: 600; font-size: 16px; margin: 10px 0 4px; }
+      .store-btn {
+        display: block;
+        text-decoration: none;
+        border-radius: 14px;
+        padding: 16px 18px;
+        margin: 14px 0;
+        border: 1px solid var(--line);
+        background: var(--bg-raise);
+        color: var(--ink);
+        text-align: left;
+      }
+      .store-btn .small { display: block; font-size: 13px; color: var(--ink-soft); }
+      .store-btn .big { display: block; font-size: 22px; font-weight: 700; margin-top: 2px; }
+      .store-btn.recommended { border: 2px solid var(--gold); }
+      .store-btn:active { transform: scale(0.99); }
+      .pricing { color: var(--ink-soft); font-size: 15px; line-height: 1.5; margin-top: 22px; }
+      .foot { margin-top: 30px; font-size: 14px; color: var(--ink-soft); }
+      .foot a { color: var(--ink); }
+    </style>
+    <script>
+      /* If the link carries a dealer tag (?d=casey), pass it through to the store links. */
+      (function () {
+        try {
+          var d = new URLSearchParams(window.location.search).get('d');
+          window.__dealer = (d === 'casey' || d === 'christian') ? d : null;
+        } catch (e) { window.__dealer = null; }
+      })();
+    </script>
+  </head>
+  <body>
+    <main>
+      <span class="badge">FreeBee</span>
+      <h1>Get FreeBee</h1>
+      <p class="sub">The dashboard app for the Surron Ultra Bee — 2024, 2025 and 2026. Pick your store:</p>
+      <p id="hint"></p>
+      <a class="store-btn" id="ios-btn" href="https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227">
+        <span class="small">For iPhone — Download on the</span>
+        <span class="big">App Store</span>
+      </a>
+      <a class="store-btn" id="android-btn" href="https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee">
+        <span class="small">For Android — Get it on</span>
+        <span class="big">Google Play</span>
+      </a>
+      <p class="pricing">Free to download and try. The basic connection, readings, and your first complete Bike Check are free. Everything unlocks with the one-time $34.99 payment. No subscription, no ads.</p>
+      <p class="foot">Silver Galleon Works LLC · <a href="https://silvergalleonworks.com/">silvergalleonworks.com</a></p>
+    </main>
+    <script>
+      (function () {
+        try {
+          var d = window.__dealer;
+          var ios = document.getElementById('ios-btn');
+          var and = document.getElementById('android-btn');
+          if (d) {
+            ios.href = 'https://apps.apple.com/app/freebee-ultra-bee-dashboard/id6838089227?ct=' + d;
+            and.href = 'https://play.google.com/store/apps/details?id=com.silvergalleonworks.freebee&referrer=' +
+              encodeURIComponent('utm_source=' + d + '&utm_medium=dealer_qr');
+          }
+          var ua = navigator.userAgent || '';
+          var hint = document.getElementById('hint');
+          if (/iPhone|iPad|iPod/i.test(ua)) {
+            ios.classList.add('recommended');
+            hint.textContent = "You're on an iPhone — the App Store button is yours.";
+          } else if (/Android/i.test(ua)) {
+            and.classList.add('recommended');
+            hint.textContent = "You're on Android — the Google Play button is yours.";
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </body>
+</html>
