@@ -79,6 +79,7 @@
         } catch (e) { window.__dealer = null; }
       })();
     </script>
+    <script data-goatcounter="https://silvergalleonworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </head>
   <body>
     <main>
@@ -117,6 +118,17 @@
             and.classList.add('recommended');
             hint.textContent = "You're on Android — the Google Play button is yours.";
           }
+          var tag = d ? ('-' + d) : '';
+          var tap = function (name) {
+            try {
+              if (window.goatcounter && window.goatcounter.count) {
+                window.goatcounter.count({ path: name + tag, event: true });
+              }
+            } catch (e2) {}
+          };
+          ios.addEventListener('click', function () { tap('tap-ios'); });
+          and.addEventListener('click', function () { tap('tap-android'); });
+          if (d) { tap('view'); }
         } catch (e) {}
       })();
     </script>
